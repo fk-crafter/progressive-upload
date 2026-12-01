@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  background-color: #f3f2ef;
+  color: #1c1917;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
+
+/* Extrémité droite tramée (pixel dithering) de la barre de progression */
+.dither-progress-tip {
+  background-image:
+    radial-gradient(circle, #52504e 1.1px, transparent 1.2px),
+    radial-gradient(circle, #787572 1px, transparent 1.1px);
+  background-size: 4px 4px, 6px 6px;
+  background-position: 0 0, 2px 2px;
+  mask-image: linear-gradient(to right, black 15%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, black 15%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+}
