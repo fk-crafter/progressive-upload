@@ -17,6 +17,18 @@ export const Route = createRootRoute({
       {
         title: 'Progressive Upload',
       },
+      {
+        name: 'apple-mobile-web-app-title',
+        content: 'Progressive Upload',
+      },
+      {
+        property: 'og:title',
+        content: 'Progressive Upload',
+      },
+      {
+        property: 'og:image',
+        content: '/apple-touch-icon.png?v=3',
+      },
     ],
     links: [
       {
@@ -25,12 +37,27 @@ export const Route = createRootRoute({
       },
       {
         rel: 'icon',
+        href: '/favicon.ico?v=3',
+        sizes: 'any',
+      },
+      {
+        rel: 'icon',
         type: 'image/png',
-        href: '/favicon.png',
+        href: '/favicon.png?v=3',
       },
       {
         rel: 'apple-touch-icon',
-        href: '/apple-touch-icon.png',
+        sizes: '180x180',
+        href: '/apple-touch-icon.png?v=3',
+      },
+      {
+        rel: 'apple-touch-icon-precomposed',
+        sizes: '180x180',
+        href: '/apple-touch-icon-precomposed.png?v=3',
+      },
+      {
+        rel: 'manifest',
+        href: '/manifest.json',
       },
     ],
   }),
