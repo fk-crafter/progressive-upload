@@ -37,27 +37,12 @@ export const Route = createRootRoute({
       },
       {
         rel: 'icon',
-        href: '/favicon.ico?v=3',
-        sizes: 'any',
-      },
-      {
-        rel: 'icon',
         type: 'image/png',
-        href: '/favicon.png?v=3',
+        href: '/favicon.png',
       },
       {
         rel: 'apple-touch-icon',
-        sizes: '180x180',
-        href: '/apple-touch-icon.png?v=3',
-      },
-      {
-        rel: 'apple-touch-icon-precomposed',
-        sizes: '180x180',
-        href: '/apple-touch-icon-precomposed.png?v=3',
-      },
-      {
-        rel: 'manifest',
-        href: '/manifest.json',
+        href: '/apple-touch-icon.png',
       },
     ],
   }),
